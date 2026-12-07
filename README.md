@@ -19,8 +19,14 @@ XでクリックするとランダムにWikipediaの記事が表示されるポ�
 - **インフラ・開発環境:** Docker / Render
 - **外部API・データソース:** Google Maps API / UNESCOの世界遺産リスト(https://data.unesco.org/explore/dataset/whc001/information/)
 
+## 工夫した点
+
+### 複数資産で構成される世界遺産の場合
+複数の地域や建造物で構成される世界遺産の場合、データ上の単純な中心座標をGoogle Mapsで表示すると、構成資産の間にある何も無いエリアが映ってしまう問題がありました。
+これを防ぐため、構成資産が複数存在する世界遺産については、構成資産リストの一番上に記載されている代表的な建造物・地点の座標を採用しています。
+
 ## 画面遷移図
-（作成後にURLを記載）
+![画面遷移図](docs/images/screen-transition.png)
 
 ## ER図
-（作成後にURLを記載）
+![ER図](docs/images/er-diagram.png)

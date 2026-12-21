@@ -74,7 +74,7 @@ id,name_en,country_name,country_code,registered_year,category,region,latitude,lo
 1473,Brâncuși Monumental Ensemble of Târgu Jiu,Romania,RO,2024,Cultural,Europe and North America,45.0382777778,23.2787777778
 1688,Cultural Landscape of Kenozero Lake,Russian Federation,RU,2024,Cultural,Europe and North America,61.928,38.1726111111
 1712,The Cultural Landscape of Al-Faw Archaeological Area,Saudi Arabia,SA,2024,Cultural,Arab States,19.7649166667,45.1633888889
-1567,Funerary and memory sites of the First World War (Western Front),"France,Belgium","FR,BE",2023,Cultural,Europe and North America,,
+1567,Funerary and memory sites of the First World War (Western Front),"France,Belgium","FR,BE",2023,Cultural,Europe and North America,50.0505,2.6858
 1686,Anticosti,Canada,CA,2023,Natural,Europe and North America,49.5386111111,-63.2452777778
 1665,Cultural Landscape of Old Tea Forests of the Jingmai Mountain in Pu’er,China,CN,2023,Cultural,Asia and the Pacific,22.1841666667,100.0075
 692,Forest Massif of Odzala-Kokoua,Congo,CG,2023,Natural,Africa,1.3355555556,14.8602777778
@@ -301,7 +301,7 @@ id,name_en,country_name,country_code,registered_year,category,region,latitude,lo
 1412,Red Bay Basque Whaling Station,Canada,CA,2013,Cultural,Europe and North America,51.726925,-56.4295222222
 1422,Golestan Palace,Iran (Islamic Republic of),IR,2013,Cultural,Asia and the Pacific,35.6803666667,51.4205111111
 1427,Mount Etna,Italy,IT,2013,Natural,Europe and North America,37.7561111111,14.9966666667
-1430,Namib Sand Sea,Namibia,,2013,Natural,Africa,-24.8852777778,15.4077777778
+1430,Namib Sand Sea,Namibia,NA,2013,Natural,Africa,-24.8852777778,15.4077777778
 1402,Al Zubarah Archaeological Site,Qatar,QA,2013,Cultural,Arab States,25.9780555556,51.0297222222
 1411,Ancient City of Tauric Chersonese and its Chora,Ukraine,UA,2013,Cultural,Europe and North America,44.5238888889,33.5008333333
 1278,Historic Monuments and Sites in Kaesong,Democratic People's Republic of Korea,KP,2013,Cultural,Asia and the Pacific,37.985589,126.505203
@@ -435,7 +435,7 @@ id,name_en,country_name,country_code,registered_year,category,region,latitude,lo
 166,Sydney Opera House,Australia,AU,2007,Cultural,Asia and the Pacific,-33.8566666667,151.2152777777
 1260,Mehmed Paša Sokolović Bridge in Višegrad,Bosnia and Herzegovina,BA,2007,Cultural,Europe and North America,43.7814444444,19.288025
 1248,South China Karst,China,CN,2007,Natural,Asia and the Pacific,27.1711111111,108.094444444
-1255,Twyfelfontein or /Ui-//aes,Namibia,,2007,Cultural,Africa,-20.5947689881,14.3750965572
+1255,Twyfelfontein or /Ui-//aes,Namibia,NA,2007,Cultural,Africa,-20.5947689881,14.3750965572
 1258,Teide National Park,Spain,ES,2007,Natural,Europe and North America,28.2713888889,-16.6436111111
 1221,Rideau Canal,Canada,CA,2007,Cultural,Europe and North America,44.9943861111,-75.765125
 1112,Kaiping Diaolou and Villages,China,CN,2007,Cultural,Asia and the Pacific,22.258774,112.525727
@@ -707,7 +707,7 @@ id,name_en,country_name,country_code,registered_year,category,region,latitude,lo
 881,Temple of Heaven: an Imperial Sacrificial Altar in Beijing,China,CN,1998,Cultural,Asia and the Pacific,39.8821666667,116.406666667
 880,"Summer Palace, an Imperial Garden in Beijing",China,CN,1998,Cultural,Asia and the Pacific,39.9969444444,116.268027778
 872,Historic Site of Lyon,France,FR,1998,Cultural,Europe and North America,45.76722,4.83333
-868,Routes of Santiago de Compostela in France,France,FR,1998,Cultural,Europe and North America,,
+868,Routes of Santiago de Compostela in France,France,FR,1998,Cultural,Europe and North America,45.0456,3.8847
 842,"Cilento and Vallo di Diano National Park with the Archeological Sites of Paestum and Velia, and the Certosa di Padula",Italy,IT,1998,Cultural,Europe and North America,40.2833333333,15.4833333333
 870,Historic Monuments of Ancient Nara,Japan,JP,1998,Cultural,Asia and the Pacific,34.6888888889,135.839722222
 850,Ouadi Qadisha (the Holy Valley) and the Forest of the Cedars of God (Horsh Arz el-Rab),Lebanon,LB,1998,Cultural,Arab States,34.2538888889,35.9511111111
@@ -1172,7 +1172,7 @@ id,name_en,country_name,country_code,registered_year,category,region,latitude,lo
 162,Amiens Cathedral,France,FR,1981,Cultural,Europe and North America,49.895,2.301666667
 164,"Arles, Roman and Romanesque Monuments",France,FR,1981,Cultural,Europe and North America,43.67763889,4.630694444
 165,Cistercian Abbey of Fontenay,France,FR,1981,Cultural,Europe and North America,47.63944,4.38911
-148,Old City of Jerusalem and its Walls,Jerusalem (Site proposed by Jordan),,1981,Cultural,Arab States,31.7777777778,35.2316666667
+148,Old City of Jerusalem and its Walls,Jerusalem (Site proposed by Jordan),JO,1981,Cultural,Arab States,31.7777777778,35.2316666667
 143,"Historical Monuments at Makli, Thatta",Pakistan,PK,1981,Cultural,Asia and the Pacific,24.76666667,67.9
 171,Fort and Shalamar Gardens in Lahore,Pakistan,PK,1981,Cultural,Asia and the Pacific,31.5883822579,74.3154019394
 159,Darien National Park,Panama,PA,1981,Natural,Latin America and the Caribbean,7.736111111,-77.54722222

@@ -10,13 +10,16 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_14_042259) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_21_032307) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
   create_table "world_heritage_japanese_names", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.bigint "world_heritage_id", null: false
+    t.string "name_ja", null: false
+    t.index ["world_heritage_id"], name: "index_world_heritage_japanese_names_on_world_heritage_id", unique: true
   end
 
   create_table "world_heritages", id: :serial, force: :cascade do |t|
@@ -31,4 +34,6 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_14_042259) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
+
+  add_foreign_key "world_heritage_japanese_names", "world_heritages"
 end

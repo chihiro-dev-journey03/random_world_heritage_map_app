@@ -1,0 +1,31 @@
+<%= turbo_frame_tag "roulette_result" do %>
+  <% if @world_heritage.present? %>
+    <section class="bg-white rounded-xl shadow-md p-6 text-center space-y-6">
+      <!-- 世界遺産名 / 国名 -->
+      <div>
+        <h2 class="text-2xl font-bold text-gray-900">
+          <%= @world_heritage.display_name %>
+        </h2>
+        <p class="text-lg font-medium text-gray-700 mt-2">
+          <%= @world_heritage.display_country_name %>
+        </p>
+      </div>
+
+      <!-- 地図表示エリア -->
+      <div class="w-full h-96 md:h-[500px] bg-gray-100 rounded-lg flex flex-col items-center justify-center text-gray-500 text-sm">
+        <p>地図表示エリア</p>
+        <p class="mt-1">緯度: <%= @world_heritage.latitude %> / 経度: <%= @world_heritage.longitude %></p>
+      </div>
+
+      <!-- 再実行ボタン -->
+      <div class="pt-2">
+        <%= link_to "もう一回ルーレットを回す",
+                    roulette_path,
+                    data: { turbo_frame: "roulette_result" },
+                    class: "inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition" %>
+      </div>
+    </section>
+  <% else %>
+    <p class="text-red-600">世界遺産データが見つかりませんでした。</p>
+  <% end %>
+<% end %>

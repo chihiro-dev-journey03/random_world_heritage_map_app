@@ -1,0 +1,13 @@
+<main class="max-w-5xl mx-auto px-4 py-12 text-center">
+  <h1 class="text-3xl font-bold mb-4">世界遺産ルーレット</h1>
+  <p class="text-gray-600 mb-8">ルーレットを回すと世界中のどこかの世界遺産が表示されます。</p>
+
+  <%= turbo_frame_tag "roulette_result" do %>
+    <div class="py-12">
+      <%= link_to "ルーレットを回す",
+                  roulette_path,
+                  data: { turbo_frame: "roulette_result" },
+                  class: "inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-lg shadow transition" %>
+    </div>
+  <% end %>
+</main>
